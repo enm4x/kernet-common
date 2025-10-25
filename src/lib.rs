@@ -1,3 +1,3 @@
-mod windows;
-mod tunnel;
-mod network;
+pub mod windows;
+pub mod tunnel;
+pub mod network;
